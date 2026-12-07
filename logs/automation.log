@@ -1,0 +1,1150 @@
+2026-12-04 21:35:42,617 INFO Connected to Grafana 13.0.2
+2026-12-04 21:35:58,977 INFO Export complete | Dashboard: VM Overview [ 1SPOC ] | Table panels: 1 | VM/table rows appended: 63 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 63 rows
+2026-12-04 22:52:19,753 INFO Connected to Grafana 13.0.2
+2026-12-04 22:52:21,761 ERROR Sync failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 234, in main
+    dashboard_ref=choose_dashboard(dashboards,settings,args.scheduled); workbook=choose_workbook(settings,args.scheduled)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 87, in choose_dashboard
+    if not out['d']: raise RuntimeError('No dashboard selected.')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: No dashboard selected.
+2026-12-07 09:26:40,995 ERROR Sync failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\urllib3\connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\urllib3\connectionpool.py", line 499, in _make_request
+    conn.request(
+    ~~~~~~~~~~~~^
+        method,
+        ^^^^^^^
+    ...<6 lines>...
+        enforce_content_length=enforce_content_length,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\urllib3\connection.py", line 567, in request
+    self.endheaders()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\http\client.py", line 1362, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\http\client.py", line 1122, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\http\client.py", line 1066, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\urllib3\connection.py", line 398, in connect
+    self.sock = self._new_conn()
+                ~~~~~~~~~~~~~~^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\urllib3\connection.py", line 248, in _new_conn
+    raise ConnectTimeoutError(
+    ...<2 lines>...
+    ) from e
+urllib3.exceptions.ConnectTimeoutError: (<HTTPConnection(host='10.10.100.110', port=3000) at 0x1e322d263c0>, 'Connection to 10.10.100.110 timed out. (connect timeout=30)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\urllib3\util\retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='10.10.100.110', port=3000): Max retries exceeded with url: /api/health (Caused by ConnectTimeoutError(<HTTPConnection(host='10.10.100.110', port=3000) at 0x1e322d263c0>, 'Connection to 10.10.100.110 timed out. (connect timeout=30)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 231, in main
+    health=api_get(session,'/api/health'); logging.info('Connected to Grafana %s',health.get('version'))
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 66, in api_get
+    r=s.get(s.base_url+path,timeout=30)
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\requests\sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\requests\adapters.py", line 717, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPConnectionPool(host='10.10.100.110', port=3000): Max retries exceeded with url: /api/health (Caused by ConnectTimeoutError(<HTTPConnection(host='10.10.100.110', port=3000) at 0x1e322d263c0>, 'Connection to 10.10.100.110 timed out. (connect timeout=30)'))
+2026-12-07 09:28:40,978 INFO Connected to Grafana 13.0.2
+2026-12-07 09:29:03,043 ERROR Sync failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 234, in main
+    dashboard_ref=choose_dashboard(dashboards,settings,args.scheduled); workbook=choose_workbook(settings,args.scheduled)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 87, in choose_dashboard
+    if not out['d']: raise RuntimeError('No dashboard selected.')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: No dashboard selected.
+2026-12-07 10:18:00,656 INFO Connected to Grafana 13.0.2
+2026-12-07 10:18:15,616 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:18:15,621 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:18:15,622 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:18:15,622 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:18:15,623 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:18:15,624 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:18:15,625 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:18:15,626 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:18:15,820 INFO Export complete | Dashboard: [ RCS ] VM Overview Dashboard | Table panels: 1 | VM/table rows appended: 0 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 0 rows | No table columns/data
+2026-12-07 10:19:40,203 INFO Connected to Grafana 13.0.2
+2026-12-07 10:19:50,479 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:19:50,481 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:19:50,483 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:19:50,485 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:19:50,487 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:19:50,488 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:19:50,489 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:19:50,492 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:19:50,588 ERROR Sync failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 218, in append_panel_data
+    try: wb.save(path)
+         ~~~~~~~^^^^^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\workbook\workbook.py", line 386, in save
+    save_workbook(self, filename)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\writer\excel.py", line 291, in save_workbook
+    archive = ZipFile(filename, 'w', ZIP_DEFLATED, allowZip64=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\zipfile\__init__.py", line 1389, in __init__
+    self.fp = io.open(file, filemode)
+              ~~~~~~~^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Antarix_Sharma\\Downloads\\Templates_with_Monitoring_Data.xlsx'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 248, in main
+    written,summary=append_panel_data(workbook,dashboard_ref.get('title','Dashboard'),panels,collected)
+                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 219, in append_panel_data
+    except PermissionError: raise RuntimeError('Close the Excel workbook before syncing; it is currently locked.')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Close the Excel workbook before syncing; it is currently locked.
+2026-12-07 10:20:05,872 INFO Connected to Grafana 13.0.2
+2026-12-07 10:20:14,906 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:20:14,908 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:20:14,909 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:20:14,911 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:20:14,911 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:20:14,913 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:20:14,916 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:20:14,919 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "c:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:20:15,044 INFO Export complete | Dashboard: [ RCS ] VM Overview Dashboard | Table panels: 1 | VM/table rows appended: 0 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 0 rows | No table columns/data
+2026-12-07 10:23:16,727 INFO Connected to Grafana 13.0.2
+2026-12-07 10:23:23,290 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:23:23,291 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:23:23,292 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:23:23,293 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:23:23,293 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:23:23,294 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:23:23,295 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:23:23,295 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:23:23,491 INFO Export complete | Dashboard: [ RCS ] VM Overview Dashboard | Table panels: 1 | VM/table rows appended: 0 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 0 rows | No table columns/data
+2026-12-07 10:23:44,729 INFO Connected to Grafana 13.0.2
+2026-12-07 10:23:55,924 INFO Export complete | Dashboard: [ UNKNOWN ] VM Overview Dashboard | Table panels: 1 | VM/table rows appended: 60 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 60 rows
+2026-12-07 10:24:22,392 INFO Connected to Grafana 13.0.2
+2026-12-07 10:24:34,437 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:34,440 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:34,441 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:34,442 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:34,443 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:34,446 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:34,448 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:34,449 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:34,609 ERROR Sync failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 218, in append_panel_data
+    try: wb.save(path)
+         ~~~~~~~^^^^^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\workbook\workbook.py", line 386, in save
+    save_workbook(self, filename)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\writer\excel.py", line 291, in save_workbook
+    archive = ZipFile(filename, 'w', ZIP_DEFLATED, allowZip64=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\zipfile\__init__.py", line 1389, in __init__
+    self.fp = io.open(file, filemode)
+              ~~~~~~~^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Antarix_Sharma\\Downloads\\Templates_with_Monitoring_Data.xlsx'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 248, in main
+    written,summary=append_panel_data(workbook,dashboard_ref.get('title','Dashboard'),panels,collected)
+                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 219, in append_panel_data
+    except PermissionError: raise RuntimeError('Close the Excel workbook before syncing; it is currently locked.')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Close the Excel workbook before syncing; it is currently locked.
+2026-12-07 10:24:44,726 INFO Connected to Grafana 13.0.2
+2026-12-07 10:24:51,003 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:51,005 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:51,006 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:51,007 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:51,008 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:51,009 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:51,011 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:51,012 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:24:51,238 INFO Export complete | Dashboard: VM Overview [ ALL ] | Table panels: 1 | VM/table rows appended: 0 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 0 rows | No table columns/data
+2026-12-07 10:54:54,034 INFO Connected to Grafana 13.0.2
+2026-12-07 10:55:36,105 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:36,108 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:36,108 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:36,109 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:36,110 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:36,110 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:36,111 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:36,112 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:36,190 ERROR Sync failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 218, in append_panel_data
+    try: wb.save(path)
+         ~~~~~~~^^^^^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\workbook\workbook.py", line 386, in save
+    save_workbook(self, filename)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\writer\excel.py", line 291, in save_workbook
+    archive = ZipFile(filename, 'w', ZIP_DEFLATED, allowZip64=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\zipfile\__init__.py", line 1389, in __init__
+    self.fp = io.open(file, filemode)
+              ~~~~~~~^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Antarix_Sharma\\Downloads\\Templates_with_Monitoring_Data.xlsx'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 248, in main
+    written,summary=append_panel_data(workbook,dashboard_ref.get('title','Dashboard'),panels,collected)
+                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 219, in append_panel_data
+    except PermissionError: raise RuntimeError('Close the Excel workbook before syncing; it is currently locked.')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Close the Excel workbook before syncing; it is currently locked.
+2026-12-07 10:55:48,508 INFO Connected to Grafana 13.0.2
+2026-12-07 10:55:58,236 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:58,238 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:58,239 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:58,240 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:58,241 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:58,243 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:58,244 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:58,245 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:55:58,324 ERROR Sync failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 218, in append_panel_data
+    try: wb.save(path)
+         ~~~~~~~^^^^^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\workbook\workbook.py", line 386, in save
+    save_workbook(self, filename)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Antarix_Sharma\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\writer\excel.py", line 291, in save_workbook
+    archive = ZipFile(filename, 'w', ZIP_DEFLATED, allowZip64=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\zipfile\__init__.py", line 1389, in __init__
+    self.fp = io.open(file, filemode)
+              ~~~~~~~^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Antarix_Sharma\\Downloads\\Templates_with_Monitoring_Data.xlsx'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 248, in main
+    written,summary=append_panel_data(workbook,dashboard_ref.get('title','Dashboard'),panels,collected)
+                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 219, in append_panel_data
+    except PermissionError: raise RuntimeError('Close the Excel workbook before syncing; it is currently locked.')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Close the Excel workbook before syncing; it is currently locked.
+2026-12-07 10:56:09,129 INFO Connected to Grafana 13.0.2
+2026-12-07 10:56:14,257 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:14,259 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:14,260 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:14,261 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:14,261 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:14,262 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:14,262 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:14,263 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:14,511 INFO Export complete | Dashboard: VM Overview [ ALL ] | Table panels: 1 | VM/table rows appended: 0 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 0 rows | No table columns/data
+2026-12-07 10:56:25,316 INFO Connected to Grafana 13.0.2
+2026-12-07 10:56:32,305 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:32,307 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:32,308 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:32,308 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:32,309 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:32,309 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:32,310 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:32,310 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 10:56:32,533 INFO Export complete | Dashboard: [ RCS ] VM Overview Dashboard | Table panels: 1 | VM/table rows appended: 0 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 0 rows | No table columns/data
+2026-12-07 11:07:33,027 INFO Connected to Grafana 13.0.2
+2026-12-07 11:07:37,374 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 11:07:37,376 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 11:07:37,376 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 11:07:37,377 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 11:07:37,377 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 11:07:37,378 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 11:07:37,378 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 11:07:37,379 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 160, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 122, in substitute
+    if '$__' in expr: raise RuntimeError('Query contains unresolved Grafana built-in variable(s).')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 11:07:37,525 INFO Export complete | Dashboard: [ RCS ] VM Overview Dashboard | Table panels: 1 | VM/table rows appended: 0 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 0 rows | A: Query contains unresolved Grafana built-in variable(s).; B: Query contains unresolved Grafana built-in variable(s).; C: Query contains unresolved Grafana built-in variable(s).; D: Query contains unresolved Grafana built-in variable(s).; E: Query contains unresolved Grafana built-in variable(s).; F: Query contains unresolved Grafana built-in variable(s).; G: Query contains unresolved Grafana built-in variable(s).; H: Query contains unresolved Grafana built-in variable(s).
+2026-12-07 11:10:47,182 INFO Connected to Grafana 13.0.2
+2026-12-07 11:10:51,456 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 168, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 127, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}
+2026-12-07 11:10:51,457 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 168, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 127, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}
+2026-12-07 11:10:51,457 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 168, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 127, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}
+2026-12-07 11:10:51,458 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 168, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 127, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved Grafana built-in variables: $__all",instance=~"$__all",fstype!~"rootfs|tmpfs|devtmpfs|nfs|nfs4",mountpoint!="",mountpoint!~"/boot.*"}
+2026-12-07 11:10:51,458 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 168, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 127, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}
+2026-12-07 11:10:51,459 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 168, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 127, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}
+2026-12-07 11:10:51,459 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 168, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 127, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}
+2026-12-07 11:10:51,459 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 168, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 127, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}
+2026-12-07 11:10:51,608 INFO Export complete | Dashboard: [ RCS ] VM Overview Dashboard | Table panels: 1 | VM/table rows appended: 0 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 0 rows | A: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}; B: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}; C: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}; D: Unresolved Grafana built-in variables: $__all",instance=~"$__all",fstype!~"rootfs|tmpfs|devtmpfs|nfs|nfs4",mountpoint!="",mountpoint!~"/boot.*"}; E: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}; F: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}; G: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}; H: Unresolved Grafana built-in variables: $__all",instance=~"$__all"}
+2026-12-07 11:12:57,015 INFO Connected to Grafana 13.0.2
+2026-12-07 11:13:00,754 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 180, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 143, in substitute
+    if re.search(r'\$\{?[A-Za-z_][A-Za-z0-9_]*\}?',expr): raise RuntimeError('Query contains an unresolved dashboard variable.')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains an unresolved dashboard variable.
+2026-12-07 11:13:00,757 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 180, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 143, in substitute
+    if re.search(r'\$\{?[A-Za-z_][A-Za-z0-9_]*\}?',expr): raise RuntimeError('Query contains an unresolved dashboard variable.')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains an unresolved dashboard variable.
+2026-12-07 11:13:00,759 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 180, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 143, in substitute
+    if re.search(r'\$\{?[A-Za-z_][A-Za-z0-9_]*\}?',expr): raise RuntimeError('Query contains an unresolved dashboard variable.')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains an unresolved dashboard variable.
+2026-12-07 11:13:00,760 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 180, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 143, in substitute
+    if re.search(r'\$\{?[A-Za-z_][A-Za-z0-9_]*\}?',expr): raise RuntimeError('Query contains an unresolved dashboard variable.')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains an unresolved dashboard variable.
+2026-12-07 11:13:00,762 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 180, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 143, in substitute
+    if re.search(r'\$\{?[A-Za-z_][A-Za-z0-9_]*\}?',expr): raise RuntimeError('Query contains an unresolved dashboard variable.')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains an unresolved dashboard variable.
+2026-12-07 11:13:00,763 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 180, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 143, in substitute
+    if re.search(r'\$\{?[A-Za-z_][A-Za-z0-9_]*\}?',expr): raise RuntimeError('Query contains an unresolved dashboard variable.')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains an unresolved dashboard variable.
+2026-12-07 11:13:00,766 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 180, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 143, in substitute
+    if re.search(r'\$\{?[A-Za-z_][A-Za-z0-9_]*\}?',expr): raise RuntimeError('Query contains an unresolved dashboard variable.')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains an unresolved dashboard variable.
+2026-12-07 11:13:00,768 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 180, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 143, in substitute
+    if re.search(r'\$\{?[A-Za-z_][A-Za-z0-9_]*\}?',expr): raise RuntimeError('Query contains an unresolved dashboard variable.')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Query contains an unresolved dashboard variable.
+2026-12-07 11:13:00,902 INFO Export complete | Dashboard: [ RCS ] VM Overview Dashboard | Table panels: 1 | VM/table rows appended: 0 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 0 rows | A: Query contains an unresolved dashboard variable.; B: Query contains an unresolved dashboard variable.; C: Query contains an unresolved dashboard variable.; D: Query contains an unresolved dashboard variable.; E: Query contains an unresolved dashboard variable.; F: Query contains an unresolved dashboard variable.; G: Query contains an unresolved dashboard variable.; H: Query contains an unresolved dashboard variable.
+2026-12-07 11:15:13,067 INFO Connected to Grafana 13.0.2
+2026-12-07 11:15:16,743 ERROR Panel VM Stats Overview target A failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 191, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 151, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved dashboard variables: $__all
+2026-12-07 11:15:16,745 ERROR Panel VM Stats Overview target B failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 191, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 151, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved dashboard variables: $__all
+2026-12-07 11:15:16,748 ERROR Panel VM Stats Overview target C failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 191, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 151, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved dashboard variables: $__all
+2026-12-07 11:15:16,749 ERROR Panel VM Stats Overview target D failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 191, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 151, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved dashboard variables: $__all
+2026-12-07 11:15:16,750 ERROR Panel VM Stats Overview target E failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 191, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 151, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved dashboard variables: $__all
+2026-12-07 11:15:16,751 ERROR Panel VM Stats Overview target F failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 191, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 151, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved dashboard variables: $__all
+2026-12-07 11:15:16,751 ERROR Panel VM Stats Overview target G failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 191, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 151, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved dashboard variables: $__all
+2026-12-07 11:15:16,752 ERROR Panel VM Stats Overview target H failed
+Traceback (most recent call last):
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 191, in merge_table_targets
+    expr=substitute(expr,variables,range_text)
+  File "C:\Users\Antarix_Sharma\Downloads\GrafanaExcelSync_Windows_v3\GrafanaExcelSync\app.py", line 151, in substitute
+    raise RuntimeError(
+    ...<2 lines>...
+    )
+RuntimeError: Unresolved dashboard variables: $__all
+2026-12-07 11:15:16,936 INFO Export complete | Dashboard: [ RCS ] VM Overview Dashboard | Table panels: 1 | VM/table rows appended: 0 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 0 rows | A: Unresolved dashboard variables: $__all; B: Unresolved dashboard variables: $__all; C: Unresolved dashboard variables: $__all; D: Unresolved dashboard variables: $__all; E: Unresolved dashboard variables: $__all; F: Unresolved dashboard variables: $__all; G: Unresolved dashboard variables: $__all; H: Unresolved dashboard variables: $__all
+2026-12-07 11:16:32,265 INFO Connected to Grafana 13.0.2
+2026-12-07 11:16:36,825 INFO Export complete | Dashboard: [ RCS ] VM Overview Dashboard | Table panels: 1 | VM/table rows appended: 55 | Workbook: C:\Users\Antarix_Sharma\Downloads\Templates_with_Monitoring_Data.xlsx |  | VM Stats Overview: 55 rows
