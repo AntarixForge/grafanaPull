@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Grafana → Excel Sync (Windows 11) — V3
 
 A Windows desktop utility that connects to a Grafana server, discovers dashboards at runtime, lets you select a dashboard and an existing `.xlsx` workbook, and exports Grafana **table panels** into Excel. It keeps existing workbook sheets (including `Server Inventory`) untouched and appends each selected panel's rows to its own worksheet.
@@ -79,3 +80,7 @@ Scheduled mode uses the last saved Grafana URL, dashboard UID and workbook path.
 - Connection failure: connect to the required VPN and test the Grafana host/port.
 - Empty panel: check the panel query, current dashboard variable selections, and log.
 - Excel permission error: close the workbook and retry.
+=======
+# grafanaPull
+This script pulls the grafana dashboards into excel.
+>>>>>>> 376297285b6d5b044f6b9381dba89292796d79d2
